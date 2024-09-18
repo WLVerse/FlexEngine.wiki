@@ -1,4 +1,4 @@
-**Welcome to the FlexEngine wiki!**
+![flexengine_logo_white](https://github.com/user-attachments/assets/e242952a-2513-4c72-a1a6-1a4dae8fb440)
 
 **Read the interfaces for a full list of all the functions provided.**
 
