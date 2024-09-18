@@ -15,14 +15,28 @@ AssetVariant (`std::variant<Asset::Texture, Asset::Shader, Asset::Model>`) - Thi
 
 ## Static Functions
 
-`AssetKey AddTexture(const std::string& assetkey, const Asset::Texture& texture)` - Add a custom program generated texture to an /internal root path. This is for adding custom 
+`AssetKey AddTexture(const std::string& assetkey, const Asset::Texture& texture)` - Add a custom program generated texture to an /internal root path. This is for adding textures to the asset manager programmatically instead of through a file in the asset folder.
 `void Load()` - Loads all assets in the directory.
 `void Unload()` - Unloads all assets.
 `AssetVariant* Get(AssetKey key)` - Use the macro to get instead.
 `Path DefaultDirectory()` - The hardcoded default directory which is /assets.
-`void Dump()` - Dump the entire for debugging.
+`void Dump()` - Dump the entire asset manager into the logs for debugging.
 
-# Core
+***
+
+# Core - Application
+
+## 
+
+# Core - Window
+
+# Core - Entrypoint
+
+# Core - Framerate Controller
+
+# Core - ImGui Wrapper
+
+# Core - Layer Stack
 
 # Data Structures
 
