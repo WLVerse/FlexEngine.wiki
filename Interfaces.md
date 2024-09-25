@@ -572,6 +572,9 @@ Make sure that the correct scene is set as the active scene before running any f
 - [static] `CreateEntity()` → Creates a new entity and gives it the default archetype which is for storing the entity's name. Entities are registered this way. Creating an `Entity` through other methods will not register it with the ECS.
 - [static] `DestroyEntity()` → Removes and unregisters an entity.
 
+- [static] `CloneEntity()` → Clones an entity in the current scene.
+- [static] `SaveEntityAsPrefab()` → Saves an entity in the current scene to a .flxprefab file. By default under assets/prefab
+
 - `Save()` → Saves the scene to a file
 - [static] `Load()` → Loads a scene from a file and returns a `Scene` object. It does not replace the current active scene, that is handled by the developer.
 - [static] `SaveActiveScene()` → Helper function to save the active scene to a file.
@@ -614,6 +617,9 @@ Make sure that the correct scene is set as the active scene before running any f
 - `TryGetComponent()` → Specialization that returns `true` or `false` if the get operation was successful. This is a non-destructive way to get the component.
 - `AddComponent()` → Adds a new component and allows data to be passed in to the constructor. Works very similarly to `std::make_shared`.
 - `RemoveComponent()` → Removes a component
+
+## Prefabs.h
+- `SpawnEntityFromPrefab()` → Returns an entity created from the prefab of that name which was passed in
 
 ## Data Structure Reference
 
